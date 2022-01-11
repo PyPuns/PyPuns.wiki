@@ -13,7 +13,7 @@ After you installed the module you can use the ```pypuns.get_pun()``` method to 
 ### pypuns.get_pun()
 With the ```get_pun()``` method you can set some parameters to get puns of various languages and categories (to see the full languages and categories list click here).   
 You can set the method with these parameters ```get_pun(language, category)```.  
-Below are listed the possibilities:
+Below are listed the possibilities and their default values:
 
 |   Parameter    | Possibilies | Default |
 | -------------- | ----------- | ------- | 
