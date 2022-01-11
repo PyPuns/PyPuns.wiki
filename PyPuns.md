@@ -1,4 +1,3 @@
-# PyPuns
 
 > Puns for everyone to laugh at.
 
