@@ -1,5 +1,3 @@
-# Languages and Categories
-
 ## Languages
 PyPuns fully supports these languages: 
 
