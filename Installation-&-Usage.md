@@ -1,11 +1,11 @@
-If you need help with using PyPuns read this page!
+> If you need help with using PyPuns read this page!
 
 ## Installation
 
 ```
 pip install pypuns
 ```
-> You can use pip to install this package.
+You can use pip to install this package.
 
 ## Usage
 After you installed the module you can use the ```get_pun()``` method to get random puns directly in your script. 
