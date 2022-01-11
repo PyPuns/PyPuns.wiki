@@ -8,7 +8,7 @@ pip install pypuns
 You can use pip to install this package.
 
 ## Usage
-After you installed the module you can use the ```get_pun()``` method to get random puns directly in your script. 
+After you installed the module you can use the ```pypuns.get_pun()``` method to get random puns directly in your script. 
 
 ### pypuns.get_pun()
 With the ```get_pun()``` method you can set some parameters to get puns of various languages and categories (to see the full languages and categories list click here).   
